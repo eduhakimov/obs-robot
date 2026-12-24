@@ -1,0 +1,13 @@
+﻿OBS Robot quyidagi komponentlardan foydalanadi / Third-party components:
+
+FFmpeg (N-129308-g17de9f8597-20261126), LGPL v3 build by BtbN. Alohida dastur sifatida ishga tushiriladi (bin\ffmpeg.exe),
+o'zgartirilmagan; uni o'z nusxangiz bilan almashtirishingiz mumkin.
+Runs as a separate, unmodified program (bin\ffmpeg.exe) and may be replaced with your own build.
+Source code: https://github.com/FFmpeg/FFmpeg , build scripts: https://github.com/BtbN/FFmpeg-Builds
+
+Python (PSF License)  https://www.python.org
+Tcl/Tk (BSD-style)    https://www.tcl.tk
+Pillow (MIT-CMU)      https://python-pillow.org
+psutil (BSD-3)        https://github.com/giampaolo/psutil
+PyAudioWPatch (MIT), PortAudio (MIT)  https://github.com/s0d3s/PyAudioWPatch
+Nuitka runtime        https://nuitka.net
