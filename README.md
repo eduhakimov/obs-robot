@@ -2,7 +2,7 @@
 
 Dars, o'yin va ekran yozuvini bir tugma bilan boshlaydigan, vaqtida to'xtatib, papkalarga saralab saqlaydigan Windows dasturi.
 
-**[Yuklab olish (Windows, 58 MB)](https://github.com/eduhakimov/obs-robot/raw/main/OBSRobot-ornatgich.exe)** · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-obs-robot.html) · [English](#english) · [Русский](#русский)
+**[Yuklab olish (Windows, 57 MB)](https://github.com/eduhakimov/obs-robot/raw/main/OBSRobot-ornatgich.exe)** · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-obs-robot.html) · [English](#english) · [Русский](#русский)
 
 ![OBS Robot](rasmlar/1.webp)
 
@@ -17,7 +17,7 @@ Dars, o'yin va ekran yozuvini bir tugma bilan boshlaydigan, vaqtida to'xtatib, p
 
 ## O'rnatish
 1. [OBSRobot-ornatgich.exe](https://github.com/eduhakimov/obs-robot/raw/main/OBSRobot-ornatgich.exe) faylini yuklab oling va oching.
-2. Tilni tanlang, shartlarni qabul qiling, **O'rnatish** tugmasini bosing. Administrator huquqi va internet kerak emas.
+2. Tilni tanlang, **Davom etish** va **O'rnatish** tugmalarini bosing. Shartlar birinchi sahifadagi havolada. Administrator huquqi va internet kerak emas.
 3. Dastur ochilgach, mikrofon va papkani tanlang. OBS Studio bilan ishlatsangiz, **Sozlash va ishga tushirish** tugmasini bosing.
 
 O'rnatgichda pullik raqamli imzo yo'q, shuning uchun Windows "noma'lum nashriyot" deb ogohlantirishi mumkin. Faylni faqat shu yerdan oling va SHA-256 summasini [SHA256.txt](SHA256.txt) dagi bilan solishtiring.
