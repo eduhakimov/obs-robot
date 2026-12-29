@@ -2,7 +2,7 @@
 
 Dars, o'yin va ekran yozuvini bir tugma bilan boshlaydigan, vaqtida to'xtatib, papkalarga saralab saqlaydigan Windows dasturi.
 
-**[Yuklab olish (Windows, 57 MB)](https://github.com/eduhakimov/obs-robot/raw/main/OBSRobot-ornatgich.exe)** · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-obs-robot.html) · [English](#english) · [Русский](#русский)
+**[Yuklab olish (Windows, 57 MB)](https://github.com/eduhakimov/obs-robot/raw/main/OBSRobot-ornatgich.exe)** · [Dastur sahifasi](https://eduhakimov.uz/ishlar/d-obs-robot.html) · [English](#english) · [Русский](#русский)
 
 ![OBS Robot](rasmlar/1.webp)
 
